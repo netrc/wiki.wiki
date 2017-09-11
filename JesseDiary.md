@@ -5,6 +5,9 @@ Notes
   * https://en.wikipedia.org/wiki/RMS_Carmania_(1905)
   * http://www.diannebauer.com/THE%20SHIPS/CARMANIA/CARMANIA.htm
 
+
+* G.W. Ho - http://www.ww1infantrycos.co.uk/blackwatch.html
+
 ***
 
 frontispiece
