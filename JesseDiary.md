@@ -6,7 +6,7 @@ Notes
   * http://www.diannebauer.com/THE%20SHIPS/CARMANIA/CARMANIA.htm
 
 
-* G.W. Ho - http://www.ww1infantrycos.co.uk/blackwatch.html
+* Gordon Haddon Bower - http://www.ww1infantrycos.co.uk/blackwatch.html
 
 ***
 
