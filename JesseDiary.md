@@ -79,6 +79,7 @@ Sept 28 - At last we are in the danger zone and precautions have doubled. I stoo
 
 ----------jpeg pg 6
 the ranges of 500 to 3000 yards, examining carefuly water areas over which gulls are seen to be hovering.
+
      3. I will report the location of any unusual or suspicious objects to a member of the ships crew on duty.
      4. I will not leave my posst unless properly relieved or in case the signaling device is not working to report to the bridge or in case the order is given to take to boat in which case I will proceed to my properly assigned boat section."
 
