@@ -1,5 +1,7 @@
 Welcome to the wiki wiki!
 
-Pre-project pages
+
+* [[2022 Trip]]
+
 
 * [[JesseDiary]]
